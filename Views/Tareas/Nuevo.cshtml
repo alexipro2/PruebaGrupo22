@@ -1,0 +1,40 @@
+﻿@model PruebaGrupo2_2.web.Models.TareaEntity
+
+<div class="row">
+    <div class="col-6">
+        <h2>Crear Nueva Tarea</h2>
+    </div>
+    <div class="col-6 text-end">
+        <a class="btn btn-secondary" asp-controller="Tareas" asp-action="Index">Volver a la Lista</a>
+    </div>
+</div>
+
+<hr />
+
+<div class="row">
+    <div class="col-12">
+        <form asp-action="Nuevo" method="post">
+            <div class="mb-3">
+                <label class="form-label">Tarea</label>
+                <input asp-for="Tarea" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label for="fechaelaboracion" class="form-label">Fechaelaboracion</label>
+                <input type="date" class="form-control" id="fechaelaboracion" name="fechaelaboracion" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Descripcion</label>
+                <input asp-for="Descripcion" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Estatus</label>
+                <input asp-for="Estatus" class="form-control" />
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+            </div>
+        </form>
+    </div>
+</div>
